@@ -139,7 +139,7 @@ Hands-on Java, Spring Boot, SQL, and full-stack development exercises completed 
 
 📧 **Email:** [saketranjan1902@gmail.com](mailto:saketranjan1902@gmail.com)
 
-💼 **LinkedIn:** *(Add your LinkedIn profile URL here)*
+💼 **LinkedIn:** https://www.linkedin.com/in/saket-ranjan-a89474418/
 
 🌐 **GitHub:** https://github.com/Saket19Ranjan
 
