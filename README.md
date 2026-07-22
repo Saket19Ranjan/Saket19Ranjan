@@ -1,154 +1,112 @@
 <div align="center">
 
-# Hi 👋, I'm Saket Ranjan
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=220&section=header&text=Saket%20Ranjan&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-### 💻 Computer Science Engineering Student | Full Stack Developer | AI Enthusiast
+<h1>Hi 👋 I'm Saket Ranjan</h1>
 
-*"Passionate about building scalable applications, solving real-world problems, and continuously learning new technologies."*
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Java+Developer;Spring+Boot+Developer;React+Developer;Learning+AI+%26+Machine+Learning;Always+Building+Cool+Projects"/>
+
+<p>
+
+<img src="https://komarev.com/ghpvc/?username=Saket19Ranjan&label=Profile+Views&color=blue&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/Saket19Ranjan?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/Saket19Ranjan?style=for-the-badge"/>
+
+</p>
 
 </div>
 
 ---
 
-# 👋 About Me
+# 🚨 Important Notice
 
-* 🎓 B.Tech in Computer Science & Engineering
-* 💻 Full Stack Developer with experience in Java, Spring Boot, React, Node.js & MongoDB
-* 🌱 Currently learning **Spring Boot, System Design, AI & Machine Learning**
-* 🚀 Passionate about building real-world software projects
-* 📚 Always exploring new technologies and improving my development skills
-* 🎯 Aspiring Software Engineer eager to contribute to impactful products
+> **Previous GitHub Account:** `Saket22Ranjan`
 
----
+Unfortunately, my previous GitHub account was suspended.
 
-# 📢 Important Notice
+Most of my major projects, contributions, and commit history were hosted there.
 
-Some of my previous work and repositories were hosted on my former GitHub account **`Saket22Ranjan`**.
+I have already contacted GitHub Support and I'm currently working to recover the account.
 
-Unfortunately, that account has been **suspended**, and I am currently working with GitHub Support to restore access to it.
-
-As a result, some of my earlier projects, commits, and contributions are temporarily unavailable on this profile. While the recovery process is ongoing, I am rebuilding and uploading my projects to this GitHub account (**Saket19Ranjan**).
-
-Thank you for visiting my profile. I appreciate your understanding and look forward to sharing more of my work here.
+Meanwhile, I am rebuilding and uploading all of my projects to this new profile.
 
 ---
 
-# 🚀 Tech Stack
+# 💻 About Me
 
-## Languages
+🎓 Computer Science Engineering Student
 
-* Java
-* Python
-* JavaScript
-* SQL
-* HTML5
-* CSS3
+💻 Full Stack Developer
 
-## Backend
+🚀 Passionate about building scalable web applications
 
-* Spring Boot
-* Node.js
-* Express.js
-* REST APIs
+🌱 Learning Spring Boot, AI & Machine Learning
 
-## Frontend
+⚡ Love solving real-world problems through code
 
-* React.js
-* Bootstrap
-* Tailwind CSS
+---
 
-## Databases
+# ⚙️ Tech Stack
 
-* MongoDB
-* MySQL
+<p align="center">
 
-## Tools & Technologies
+<img src="https://skillicons.dev/icons?i=java,spring,react,nodejs,express,mongodb,mysql,python,javascript,html,css,git,github,vscode,eclipse,idea,postman,maven"/>
 
-* Git
-* GitHub
-* Maven
-* Eclipse
-* VS Code
-* IntelliJ IDEA
-* Postman
+</p>
 
 ---
 
 # 🚀 Featured Projects
 
-### 🍷 Liquor Lane
-
-A modern liquor ordering platform with authentication, shopping cart, and responsive UI.
-
-### 💰 BATUA
-
-A personal expense tracker that helps users manage income, expenses, and budgets efficiently.
-
-### 💬 CampusBeats
-
-A real-time campus communication platform with authentication and chat functionality.
-
-### 👕 Bastard_Wears
-
-A MERN Stack e-commerce clothing website featuring authentication, product management, and shopping cart functionality.
-
-### 🚗 Vehicle Rental System
-
-A full-stack vehicle rental application for booking, managing vehicles, and handling rentals.
-
-### 📘 Cognizant Digital Nurture Hands-On
-
-Hands-on Java, Spring Boot, SQL, and full-stack development exercises completed during Cognizant Digital Nurture training.
+| Project                      | Tech                |
+| ---------------------------- | ------------------- |
+| 🍷 Liquor Lane               | MERN                |
+| 💰 BATUA                     | React + Node        |
+| 💬 CampusBeats               | Socket.IO + MongoDB |
+| 👕 Bastard_Wears             | MERN Stack          |
+| 🚗 Vehicle Rental System     | Spring Boot         |
+| 📘 Cognizant Digital Nurture | Java                |
 
 ---
 
-# 💡 Core Skills
+# 📊 GitHub Analytics
 
-* Object-Oriented Programming (OOP)
-* Data Structures & Algorithms
-* Full Stack Web Development
-* REST API Development
-* Database Design
-* Problem Solving
-* Version Control with Git
-* Software Development Lifecycle
+<p align="center">
 
----
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Saket19Ranjan&show_icons=true&theme=tokyonight"/>
 
-# 🌱 Currently Learning
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saket19Ranjan&layout=compact&theme=tokyonight"/>
 
-* Spring Boot
-* Microservices
-* System Design
-* AI & Machine Learning
-* Cloud Computing
+</p>
 
----
+<p align="center">
 
-# 📊 GitHub Statistics
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saket19Ranjan&theme=tokyonight"/>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Saket19Ranjan\&show_icons=true\&theme=tokyonight\&hide_border=true)
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Saket19Ranjan\&layout=compact\&theme=tokyonight\&hide_border=true)
+<p align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Saket19Ranjan\&theme=tokyonight\&hide_border=true)
+<img src="https://github-profile-trophy.vercel.app/?username=Saket19Ranjan&theme=tokyonight&column=4"/>
+
+</p>
 
 ---
 
-# 📫 Connect With Me
+# 🌐 Connect With Me
 
 📧 **Email:** [saketranjan1902@gmail.com](mailto:saketranjan1902@gmail.com)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/saket-ranjan-a89474418/
 
-🌐 **GitHub:** https://github.com/Saket19Ranjan
-
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my GitHub profile!
+### ⭐ Thanks for visiting my profile!
 
-*"Code. Learn. Build. Repeat."* 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:6C63FF&height=120&section=footer"/>
 
 </div>
